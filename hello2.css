@@ -1,0 +1,28 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.container{
+    width: 880px;
+    height:192px;
+    border: 4px solid orange;
+    background-color: #811453;
+  
+}
+.carre{
+    width:80px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 10px;
+    background-color: turquoise;
+    color:red;
+  
+}
+.dune{
+    display: flex;
+    gap:20px;
+    align-items: center;
+    justify-content: flex-end; 
+}
